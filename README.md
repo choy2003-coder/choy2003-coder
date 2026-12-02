@@ -3,7 +3,7 @@
 대한변호사협회 등록 **이혼 전문변호사 · 형사법 전문변호사**입니다. 서울 서초동에서 이혼·가사 사건과 형사 사건(수사·재판·피해자 고소)을 직접 맡고 있습니다.
 이 계정에서는 의뢰인과 일반인이 쓸 수 있는 법률 정보, 계산 도구, 공개 데이터를 코드로 관리합니다.
 
-Attorney **Choi Yeom**, BK Law Office (Seoul). Certified by the Korean Bar Association as a specialist in **divorce/family law** and **criminal law**. Consultation available in Korean and English.
+Attorney **Choi Yum (최염)**, BK Law Office (Seoul). Certified by the Korean Bar Association as a specialist in **divorce/family law** and **criminal law**. Consultation available in Korean and English.
 
 ### 자격
 
